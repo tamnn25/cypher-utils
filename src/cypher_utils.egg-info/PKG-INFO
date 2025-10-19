@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: cypher-utils
+Version: 0.1.0
+Summary: Personal Python utilities (logging, AWS, decorators, helpers)
+Author: cypher last
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: boto3>=1.34.0
+Requires-Dist: requests>=2.32.0
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: flake8; extra == "dev"
+Requires-Dist: moto; extra == "dev"
+Dynamic: license-file
